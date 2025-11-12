@@ -1,0 +1,2 @@
+#!/usr/bin/env ruby
+puts 'This is a minimal Rails bin stub. Use `bundle exec rails` if Rails is installed.'
